@@ -1,0 +1,47 @@
+{
+    "manual_hero_counters": [
+      {
+        "hero_name": "Bristleback",
+        "counter_hero": "Legion Commander",
+        "reason": "Duel can force bb to face the front, making his less tanky"
+      },
+      {
+        "hero_name": "Legion Commander",
+        "counter_hero": "Winter-Wyvern",
+        "reason": "Cold embrace can help dueled allies"
+      }
+    ],
+    "manual_item_counters": [
+      {
+        "hero_name": "Phantom Assassin",
+        "item_name": "Monkey King Bar",
+        "reason": "Breaks through pa's evasion"
+      }
+    ],
+    "hero_tips": [
+      {
+        "hero_name": "Medusa",
+        "tip": "Medusa is a storng late game hero, don't give her space during the early game"
+      }
+    ],
+    "fallback_counters": [
+      {
+        "hero_name": "Medusa",
+        "counter_hero": "Slark",
+        "reason": "Slark usually builds Diffusal Blade which drains mana."
+      },
+      {
+        "hero_name": "Medusa",
+        "counter_hero": "Lion",
+        "reason": "mana drain"
+      }
+    ],
+    "meta_heroes": [
+      { "hero_name": "Lion" },
+      { "hero_name": "Pudge" },
+      { "hero_name": "Invoker" },
+      { "hero_name": "Witch Doctor" },
+      { "hero_name": "Medusa" }
+    ]
+  }
+  
